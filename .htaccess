@@ -1,0 +1,9 @@
+Options -Indexes
+
+<IfModule mod_rewrite.c>
+    RewriteEngine On
+
+    # Blokeia asesu diretu ba pasta raiz no pasta internu hotu ho 404 Not Found,
+    # husik de'it pasta public/ atu responde husi public/.htaccess.
+    RewriteRule ^(?!public(?:/|$)) - [R=404,L]
+</IfModule>
